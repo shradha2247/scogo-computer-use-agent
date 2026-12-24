@@ -1,0 +1,14 @@
+mss
+opencv-python
+numpy
+pyautogui
+faster-whisper
+streamlit
+python-dotenv
+pydantic
+sounddevice
+scipy
+pytesseract
+Pillow
+google-genai
+pygetwindow
